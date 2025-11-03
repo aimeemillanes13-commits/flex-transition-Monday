@@ -1,7 +1,7 @@
 /* Reset and base styles */
 * {
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
     box-sizing: border-box;
 }
 
@@ -15,8 +15,8 @@ body {
    =========================================== */
 
 .navbar {
-    /* TODO: Add display: flex to make this a flex container */
-    /* TODO: Add justify-content: space-between to space logo and links apart */
+    flex-direction: row;
+    justify-content: center;
     /* TODO: Add align-items: center to center items vertically */
     padding: 1rem 2rem;
     background-color: #333;
